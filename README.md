@@ -54,13 +54,6 @@ For quinalizarin, linear interpolation achieved lower mean full-spectrum cross-v
 
 Quinalizarin displayed the largest predicted endpoint colour difference. Alpha-hydroxyorcein showed a smaller response but lower local prediction error. These are separate screening criteria.
 
-## Dataset representations
-
-- **Chemical Garden:** four flowers represent the four colourants, with eleven petals per flower corresponding to measured pH 2–12. Petal colours are calculated from the corresponding experimental absorbance spectra; geometry is defined mathematically.
-- **Chemical Colour Atlas:** a complementary grid of the calculated colours across measured pH and colourants.
-
-Both are data visualisations, not photographs of dyed textiles.
-
 ## Limitations and next steps
 
 The colour-rendering pipeline uses normalisation and simplified viewing assumptions; it does not fully remove concentration or optical path length effects. The fitted component spectra and apparent pKa parameters are mathematical model estimates rather than experimentally verified isolated molecular species. No new spectroscopy, artificial-sweat testing, fabric dyeing, skin compatibility or durability tests were conducted.
