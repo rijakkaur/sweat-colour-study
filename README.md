@@ -6,13 +6,13 @@ An independent application-oriented analysis of published experimental absorbanc
 
 ## Research question
 
-Which pH-responsive colourants offer a distinguishable colour response in the selected pH interval of 4.5–6.5, and how reliably can their spectral and colour responses be predicted?
+Which pH-responsive colourants offer a distinguishable colour response in the selected pH interval of 4.5-6.5, and how reliably can their spectral and colour responses be predicted?
 
 The study compares four colourants using measured solution spectra, linear interpolation, equilibrium-based spectral modelling, perceptual colour differences and leave-one-pH-out cross-validation. It does not establish performance on fabric or in real sweat.
 
 ## Dataset
 
-The upstream [DyeDactic](https://github.com/colorifix/DyeDactic) dataset (`data/pigment_ph_SI.csv`) provides 44 experimental spectra: four colourants, eleven pH conditions (2–12), and 211 absorbance measurements per spectrum (380–800 nm in 2 nm steps).
+The upstream [DyeDactic](https://github.com/colorifix/DyeDactic) dataset (`data/pigment_ph_SI.csv`) provides 44 experimental spectra: four colourants, eleven pH conditions (2-12), and 211 absorbance measurements per spectrum (380-800 nm in 2 nm steps).
 
 The dataset labels the orcein sample as alpha-hydroxyorcein; the paper discusses experimental orcein as a mixture, so it should not be interpreted as a verified pure component.
 
