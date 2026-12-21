@@ -60,9 +60,6 @@ The colour-rendering pipeline uses normalisation and simplified viewing assumpti
 
 Future work could investigate inverse colour-to-pH calibration, uncertainty, lighting, substrate effects, reversibility and validation using artificial sweat.
 
-## Repository status
-
-This README documents the reported analysis. The original local Python scripts and generated visualisations are pending upload; reproducibility has not yet been verified against the repository contents.
 
 ## References and attribution
 
