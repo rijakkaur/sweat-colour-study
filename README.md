@@ -67,3 +67,9 @@ Future work could investigate inverse colour-to-pH calibration, uncertainty, lig
 - [Original DyeDactic repository, data and upstream workflow](https://github.com/colorifix/DyeDactic).
 
 This project reuses published experimental data and adapts spectral colour-conversion methods. Python development and troubleshooting were assisted by AI. All upstream data and code remain subject to their original licensing and attribution requirements.
+
+## Study figures
+
+[View the complete gallery of 18 figures in analysis order](images/study-figures/README.md), from the original absorbance spectra and model assumptions to cross-validation, dye ranking and local colour sensitivity.
+
+The original [colour atlas](images/colour_palette.png) and [chemical garden](images/flowers.png) are also available.
